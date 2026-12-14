@@ -78,8 +78,7 @@ public class Dominio implements IDominio {
  
     @Override
     public List<Taller> obtenerTalleres() {
-        // Solo se muestran los talleres disponibles (con cupo), segun
-        // el punto (a) de la descripcion del caso de uso.
+        // Solo se muestran los talleres disponibles (con cupo)
         return talleres.stream()
                 .filter(Taller::tieneCupoDisponible)
                 .collect(Collectors.toList());
